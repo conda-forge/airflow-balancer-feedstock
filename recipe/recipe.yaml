@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-balancer
-  version: "0.7.14"
+  version: "0.8.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/airflow-balancer/airflow_balancer-${{ version }}.tar.gz
-  sha256: 1968120e34b314768af161a2faf0be2e02c59fc1dc9d33fe489f362c336e99a0
+  sha256: 59fdb70c46e61358e2c1abef6983bcc1b869ef44aa9dd6853962fa5c72256077
 
 build:
   number: 0
