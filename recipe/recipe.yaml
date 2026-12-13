@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: airflow-balancer
-  version: "0.8.1"
+  version: "0.8.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/airflow-balancer/airflow_balancer-${{ version }}.tar.gz
-  sha256: e757a194b2cd59765bc023aec40a13b8bc339a1f3adf3d6b297a15b49127cc98
+  sha256: 7e5ec3e859936a758da3ac2f5d5587bb337a0938419fccda9f44b9aa856cabe8
 
 build:
   number: 0
@@ -29,7 +29,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - airflow-config >=1.12,<1.14
-    - airflow-pydantic >=1.6,<1.8
+    - airflow-pydantic >=1.6,<1.9
     - pydantic >=2
 
 tests:
